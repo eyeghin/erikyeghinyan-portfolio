@@ -17,9 +17,9 @@ Professional portfolio focused on respectful customer communication, financial a
 
 | Organization | Role | Dates |
 |---|---|---|
-| Santander Bank USA | Teller / Relationship Banker | May 2026–September 2026 |
+| Santander Bank USA | Teller / Relationship Banker | June 2026–October 2026 |
 | BTalk LLC | Account Representative | September 2025–May 2026 |
-| Guidehouse — Green Dot Bank program | AML Compliance Analyst | September 2024–September 2025 |
+| Guidehouse — Green Dot Bank program | AML Compliance Analyst | September 2024–May 2025 |
 | Teleperformance | Multilingual Customer Service Representative / Interpreter | September 2023–September 2024 |
 
 ## Evidence of results
